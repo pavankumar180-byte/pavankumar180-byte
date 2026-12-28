@@ -46,20 +46,6 @@
   </tr>
 </table>
 
-## 🎮 Play a mini game
-
-<div align="center">
-
-  <h3>MIDNIGHT DRIFT</h3>
-  <p><i>A small endless-dodging arcade game. How long can you survive?</i></p>
-  <a href="https://pavankumar180-byte.github.io/pavankumar180-byte/game/">
-    <img src="https://img.shields.io/badge/▶%20PLAY%20MIDNIGHT%20DRIFT-171b24?style=for-the-badge&logo= oyun&logoColor=white" alt="Play Midnight Drift" />
-  </a>
-  <br/>
-  <a href="https://github.com/pavankumar180-byte/pavankumar180-byte/tree/main/game">View game source</a>
-
-</div>
-
 ## GitHub stats
 
 <div align="center">
