@@ -8,8 +8,13 @@
 
 ## About
 
-I'm **Pavan Kumar**, a first-year Computer Science undergraduate at **SRM University AP** (class of 2029). I build full-stack and security-focused projects, and I'm working toward a career in **Cloud Security and DevSecOps**.
+Hey, I'm **Pavan Kumar** — a second-year Computer Engineering student focused on **Distributed Cloud Computing and AI/ML**.
 
+I enjoy building with Python and exploring how real-world AI systems work, from data processing and machine learning to LLM-powered applications.
+
+Currently exploring **SQL, PostgreSQL, Pandas, NumPy, LLMs and Retrieval-Augmented Generation (RAG)**, while strengthening my problem-solving skills through Data Structures & Algorithms.
+
+My goal is simple: write clean code, build reliable software, and grow into a software engineer capable of designing intelligent, scalable systems that last.
 <img src="https://raw.githubusercontent.com/pavankumar180-byte/pavankumar180-byte/main/assets/neural.svg" width="100%" alt="Animated neural network"/>
 
 ## Projects
