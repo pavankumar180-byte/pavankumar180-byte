@@ -6,7 +6,7 @@
 
 </div>
 
-## About
+## 😎 About
 
 Hey, I'm **Pavan Kumar** — a second-year Computer Engineering student focused on **Distributed Cloud Computing and AI/ML**.
 
@@ -17,11 +17,11 @@ Currently exploring **SQL, PostgreSQL, Pandas, NumPy, LLMs and Retrieval-Augment
 My goal is simple: write clean code, build reliable software, and grow into a software engineer capable of designing intelligent, scalable systems that last.
 <img src="https://raw.githubusercontent.com/pavankumar180-byte/pavankumar180-byte/main/assets/neural.svg" width="100%" alt="Animated neural network"/>
 
-## Projects
+## 🚀 Projects
 
 <a href="https://github.com/pavankumar180-byte/PriceHunt"><img src="https://raw.githubusercontent.com/pavankumar180-byte/pavankumar180-byte/main/assets/card-pricehunt.svg" width="100%" alt="PriceHunt: price tracker"/></a><br/><a href="https://github.com/pavankumar180-byte/riptide-zero-trust-rag"><img src="https://raw.githubusercontent.com/pavankumar180-byte/pavankumar180-byte/main/assets/card-riptide.svg" width="100%" alt="Riptide: zero-trust RAG"/></a><br/><img src="https://raw.githubusercontent.com/pavankumar180-byte/pavankumar180-byte/main/assets/card-deadcity.svg" width="100%" alt="DEAD CITY: survival game"/>
 
-## Stack
+## ⚙️ Stack
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts,html,css,spring,mysql,react,tailwind,vite,supabase,git,github,vscode&perline=9&theme=dark" alt="C, C++, Java, Python, JavaScript, TypeScript, HTML, CSS, Spring, MySQL, React, Tailwind, Vite, Supabase, Git, GitHub, VS Code"/>
@@ -33,7 +33,7 @@ My goal is simple: write clean code, build reliable software, and grow into a so
 
 </div>
 
-## Contact
+## 📬 Contact
 
 <div align="center">
   <a href="https://www.linkedin.com/in/pavankumar-sharma-9b6948395"><img src="https://img.shields.io/badge/LINKEDIN-111318?style=for-the-badge" alt="Linkedin"/></a>
