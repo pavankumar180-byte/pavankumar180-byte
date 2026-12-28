@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 260" role="img" aria-label="Monochrome flame illustration">
-<defs><filter id="g"><feGaussianBlur stdDeviation="5"/></filter></defs>
-<path d="M110 18 C125 63 184 82 170 151 C164 191 139 226 107 236 C70 246 38 215 43 171 C48 128 77 111 81 65 C102 91 111 111 107 135 C130 106 128 65 110 18Z" fill="#fff" opacity=".12" filter="url(#g)"/>
-<path d="M110 18 C125 63 184 82 170 151 C164 191 139 226 107 236 C70 246 38 215 43 171 C48 128 77 111 81 65 C102 91 111 111 107 135 C130 106 128 65 110 18Z" fill="none" stroke="#f1f2f4" stroke-width="5" stroke-linejoin="round"/>
-<path d="M112 111 C131 143 148 155 132 194 C123 215 95 221 79 200 C65 181 82 156 98 143 C101 163 110 171 117 172 C123 151 120 132 112 111Z" fill="none" stroke="#aeb4bd" stroke-width="3"/>
-</svg>
