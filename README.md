@@ -14,11 +14,7 @@ I'm **Pavan Kumar**, a first-year Computer Science undergraduate at **SRM Univer
 
 ## Projects
 
-<a href="https://github.com/pavankumar180-byte/PriceHunt"><img src="https://raw.githubusercontent.com/pavankumar180-byte/pavankumar180-byte/main/assets/card-pricehunt.svg" width="100%" alt="PriceHunt: price comparison and history tracking. Java, Spring Boot, MySQL/H2, JavaScript."/></a>
-
-<a href="https://github.com/pavankumar180-byte/riptide-zero-trust-rag"><img src="https://raw.githubusercontent.com/pavankumar180-byte/pavankumar180-byte/main/assets/card-riptide.svg" width="100%" alt="Riptide: zero-trust retrieval prototype. TypeScript, React, Vite, Supabase."/></a>
-
-<img src="https://raw.githubusercontent.com/pavankumar180-byte/pavankumar180-byte/main/assets/card-deadcity.svg" width="100%" alt="DEAD CITY: team-built survival game using data structures."/>
+<a href="https://github.com/pavankumar180-byte/PriceHunt"><img src="https://raw.githubusercontent.com/pavankumar180-byte/pavankumar180-byte/main/assets/card-pricehunt.svg" width="100%" alt="PriceHunt: price tracker"/></a><br/><a href="https://github.com/pavankumar180-byte/riptide-zero-trust-rag"><img src="https://raw.githubusercontent.com/pavankumar180-byte/pavankumar180-byte/main/assets/card-riptide.svg" width="100%" alt="Riptide: zero-trust RAG"/></a><br/><img src="https://raw.githubusercontent.com/pavankumar180-byte/pavankumar180-byte/main/assets/card-deadcity.svg" width="100%" alt="DEAD CITY: survival game"/>
 
 ## Stack
 
@@ -45,6 +41,6 @@ I'm **Pavan Kumar**, a first-year Computer Science undergraduate at **SRM Univer
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/pavankumar180-byte/pavankumar180-byte/main/assets/blackhole.webp" width="100%" alt="Animated black hole"/>
+<img src="https://raw.githubusercontent.com/pavankumar180-byte/pavankumar180-byte/main/assets/orb.webp" width="100%" alt="Glowing blue particle orb"/>
 
 </div>
