@@ -67,6 +67,7 @@ The goal for 2029: **Cloud Security / DevSecOps engineer**. Every commit is a st
 
 <div align="center">
   <a href="https://github.com/pavankumar180-byte"><img src="https://img.shields.io/badge/GITHUB-111318?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://www.linkedin.com/in/pavankumar-sharma-9b6948395"><img src="https://img.shields.io/badge/LINKEDIN-111318?style=for-the-badge" alt="LinkedIn"/></a>
   <a href="mailto:pavankumarapparaju180@gmail.com"><img src="https://img.shields.io/badge/EMAIL-111318?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </div>
 
