@@ -1,6 +1,12 @@
 <!-- PAVAN KUMAR // PROFILE README -->
 
 <div align="center">
+  <img src="https://raw.githubusercontent.com/pavankumar180-byte/pavankumar180-byte/main/assets/event-horizon.svg" width="100%" alt="Animated monochrome black hole event horizon" />
+</div>
+
+
+
+<div align="center">
 
 # PAVAN KUMAR
 
