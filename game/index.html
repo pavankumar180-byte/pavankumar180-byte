@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Midnight Drift — Pavan Kumar</title>
+<style>
+:root{color-scheme:dark;--bg:#090b10;--panel:#11151d;--line:#252c38;--muted:#929baa;--white:#edf1f7;--accent:#b8c6dc}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 0%,#1b2635 0,#090b10 55%);color:var(--white);font:15px ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;display:grid;place-items:center;padding:24px}
+main{width:min(760px,100%)}header{text-align:center;margin-bottom:18px}small{letter-spacing:.28em;color:var(--muted);font-size:10px}h1{font-size:clamp(28px,5vw,42px);letter-spacing:.12em;margin:9px 0 5px;font-weight:650}p{color:var(--muted);margin:0}
+.panel{border:1px solid var(--line);background:#0c1018cc;border-radius:18px;padding:14px;box-shadow:0 24px 80px #0009}
+.hud{display:flex;justify-content:space-between;gap:10px;padding:4px 5px 13px;color:var(--muted);font-size:12px;letter-spacing:.12em}.hud b{color:var(--white);font-size:17px;letter-spacing:0}
+canvas{display:block;width:100%;height:auto;aspect-ratio:16/10;border:1px solid #202938;border-radius:12px;background:#070a10;touch-action:none}
+.actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:13px}button{border:1px solid #394455;background:#151c28;color:var(--white);padding:11px 18px;border-radius:10px;font:inherit;cursor:pointer}button:hover{background:#202b3b}button.primary{background:#dce5f1;color:#101722;border-color:#dce5f1;font-weight:700}
+.note{text-align:center;font-size:12px;margin-top:13px}.touch{display:flex;justify-content:center;gap:14px;margin-top:12px}.touch button{min-width:64px;font-size:20px}
+</style>
+</head>
+<body><main>
+<header><small>AN INTERACTIVE MINI GAME</small><h1>MIDNIGHT DRIFT</h1><p>Stay sharp. Dodge the lights. Beat your high score.</p></header>
+<section class="panel">
+<div class="hud"><span>SCORE<br><b id="score">0000</b></span><span>BEST<br><b id="best">0000</b></span><span>MODE<br><b>ENDLESS</b></span></div>
+<canvas id="game" width="800" height="500" aria-label="Game area"></canvas>
+<div class="actions"><button class="primary" id="start">START GAME</button><button id="pause">PAUSE</button><button id="reset">RESET</button></div>
+<div class="touch"><button id="left" aria-label="Move left">←</button><button id="right" aria-label="Move right">→</button></div>
+<p class="note">Use ← → or A / D to move · On mobile, use the arrow controls · Avoid the falling blocks.</p>
+</section>
+</main>
+<script>
+(()=>{const c=document.getElementById('game'),x=c.getContext('2d'),scoreEl=document.getElementById('score'),bestEl=document.getElementById('best');let player,blocks,score,best=0,running=false,over=false,last=0,spawn=0,keys={};const W=800,H=500;
+function fresh(){player={x:W/2,y:H-58,w:34,h:34,speed:390};blocks=[];score=0;spawn=0;over=false;scoreEl.textContent='0000'}
+function start(){if(over)fresh();running=true;last=performance.now();requestAnimationFrame(loop)}
+function end(){running=false;over=true;best=Math.max(best,Math.floor(score));bestEl.textContent=String(best).padStart(4,'0');drawOverlay('RUN ENDED','Press START to try again')}
+function drawOverlay(a,b){x.fillStyle='#05080dbb';x.fillRect(0,0,W,H);x.textAlign='center';x.fillStyle='#eef3fb';x.font='600 34px system-ui';x.fillText(a,W/2,H/2-8);x.fillStyle='#aab5c5';x.font='16px system-ui';x.fillText(b,W/2,H/2+26)}
+function draw(){x.clearRect(0,0,W,H);x.strokeStyle='#192333';x.lineWidth=1;for(let i=0;i<12;i++){let yy=(i*58+(score*2)%58)%H;x.beginPath();x.moveTo(0,yy);x.lineTo(W,yy);x.stroke()}for(let i=0;i<45;i++){let sx=(i*137)%W,sy=(i*83+score*3)%H;x.fillStyle='#64748b55';x.fillRect(sx,sy,2,2)}
+for(const b of blocks){x.fillStyle='#9fb2ca';x.shadowColor='#9fb2ca';x.shadowBlur=14;x.fillRect(b.x,b.y,b.w,b.h);x.shadowBlur=0}
+x.fillStyle='#e6edf7';x.shadowColor='#9fb2ca';x.shadowBlur=18;x.beginPath();x.moveTo(player.x,player.y-20);x.lineTo(player.x+18,player.y+15);x.lineTo(player.x,player.y+8);x.lineTo(player.x-18,player.y+15);x.closePath();x.fill();x.shadowBlur=0}
+function loop(t){if(!running)return;let dt=Math.min((t-last)/1000,.04);last=t;score+=dt*10;scoreEl.textContent=String(Math.floor(score)).padStart(4,'0');let dir=(keys.right?1:0)-(keys.left?1:0);player.x=Math.max(22,Math.min(W-22,player.x+dir*player.speed*dt));spawn+=dt;if(spawn>.62){spawn=0;let size=22+Math.random()*28;blocks.push({x:Math.random()*(W-size),y:-size,w:size,h:size,v:190+Math.min(score*1.5,260)})}for(const b of blocks)b.y+=b.v*dt;blocks=blocks.filter(b=>b.y<H+50);for(const b of blocks){if(Math.abs(player.x-(b.x+b.w/2))<b.w/2+12&&Math.abs(player.y-(b.y+b.h/2))<b.h/2+12){end();break}}draw();if(running)requestAnimationFrame(loop)}
+document.addEventListener('keydown',e=>{if(['ArrowLeft','ArrowRight','a','d','A','D',' '].includes(e.key))e.preventDefault();if(e.key==='ArrowLeft'||e.key.toLowerCase()==='a')keys.left=true;if(e.key==='ArrowRight'||e.key.toLowerCase()==='d')keys.right=true;if(e.key===' '&&!running)start()});document.addEventListener('keyup',e=>{if(e.key==='ArrowLeft'||e.key.toLowerCase()==='a')keys.left=false;if(e.key==='ArrowRight'||e.key.toLowerCase()==='d')keys.right=false});
+function hold(id,k){let el=document.getElementById(id);el.addEventListener('pointerdown',e=>{e.preventDefault();keys[k]=true});['pointerup','pointerleave','pointercancel'].forEach(ev=>el.addEventListener(ev,()=>keys[k]=false))}
+hold('left','left');hold('right','right');document.getElementById('start').onclick=start;document.getElementById('pause').onclick=()=>{if(running){running=false;drawOverlay('PAUSED','Press START to continue')}else if(!over)start()};document.getElementById('reset').onclick=()=>{running=false;fresh();draw();drawOverlay('MIDNIGHT DRIFT','Press START when you are ready')};fresh();draw();drawOverlay('MIDNIGHT DRIFT','Press START to play');
+})();
+</script></body></html>
