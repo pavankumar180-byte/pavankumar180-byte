@@ -1,70 +1,64 @@
-<!--
-  PAVAN KUMAR // PROFILE README
-  Minimal dark developer profile.
--->
+<!-- PAVAN KUMAR // PROFILE README -->
 
 <div align="center">
 
-  <h1>Hey, I'm Pavan Kumar 👋</h1>
-  <p><b>Computer Science Undergraduate</b> · Distributed Cloud Computing · Exploring AI/ML</p>
-  <p><i>Learning by building. Getting better one problem at a time.</i></p>
+# PAVAN KUMAR
 
-  <img src="https://komarev.com/ghpvc/?username=pavankumar180-byte&style=flat-square&color=6b7280&label=PROFILE+VIEWS" alt="Profile views" />
+**Computer Science Undergraduate · Distributed Cloud Computing · Exploring AI/ML**
+
+*Learn deeply. Build deliberately. Iterate.*
+
+[![Portfolio](https://img.shields.io/badge/ENTER_MY_PORTFOLIO-08090d?style=for-the-badge&logo=github&logoColor=white)](https://pavankumar180-byte.github.io/pavankumar180-byte/)
+[![GitHub](https://img.shields.io/badge/GITHUB-171b24?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pavankumar180-byte)
 
 </div>
 
 ---
 
-## About me
+## `01` / Identity
 
-- 🎓 CSE undergraduate at **SRM University**
-- 🌱 Currently learning **Python, DSA, and machine learning fundamentals**
-- 🔍 Interested in **AI/ML, distributed cloud computing, and backend engineering**
-- 🧩 I enjoy solving problems and building practical projects
-- 🤝 Open to learning, collaboration, and beginner-friendly project opportunities
+```python
+developer = {
+    "name": "Pavan Kumar",
+    "specialization": "Distributed Cloud Computing",
+    "currently_learning": ["Python", "DSA", "AI / ML"],
+    "interests": ["Intelligent Systems", "Cloud Architecture", "Backend Engineering"],
+    "philosophy": "Learn deeply. Build deliberately. Iterate."
+}
+```
 
-## Tech stack
+## `02` / Selected work
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,git,github,vscode&theme=dark" alt="Tech stack" />
-</p>
+| Project | Focus |
+|:--|:--|
+| [PriceHunt](https://github.com/pavankumar180-byte/PriceHunt) | Product discovery and multi-retailer price comparison |
+| [Riptide — Zero Trust RAG](https://github.com/pavankumar180-byte/riptide-zero-trust-rag) | Retrieval-augmented generation and security-first design |
 
-## Selected projects
+## `03` / Current toolkit
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/pavankumar180-byte/PriceHunt">PriceHunt</a></h3>
-      <p>A product price-comparison project exploring product discovery and retailer data.</p>
-      <sub>JavaScript · Project</sub>
-    </td>
-    <td width="50%">
-      <h3><a href="https://github.com/pavankumar180-byte/riptide-zero-trust-rag">Riptide — Zero Trust RAG</a></h3>
-      <p>A project exploring retrieval-augmented generation with a zero-trust security approach.</p>
-      <sub>Python · Project</sub>
-    </td>
-  </tr>
-</table>
+![Python](https://img.shields.io/badge/Python-11141b?style=flat-square&logo=python)
+![C++](https://img.shields.io/badge/C++-11141b?style=flat-square&logo=cplusplus)
+![Java](https://img.shields.io/badge/Java-11141b?style=flat-square&logo=openjdk)
+![Git](https://img.shields.io/badge/Git-11141b?style=flat-square&logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-11141b?style=flat-square&logo=github)
 
-## GitHub stats
+## `04` / GitHub activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=pavankumar180-byte&show_icons=true&hide_border=true&bg_color=0d1117&title_color=e5e7eb&text_color=9ca3af&icon_color=8b949e" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pavankumar180-byte&layout=compact&hide_border=true&bg_color=0d1117&title_color=e5e7eb&text_color=9ca3af" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=pavankumar180-byte&show_icons=true&hide_border=true&bg_color=0d1117&title_color=e5e7eb&text_color=9ca3af&icon_color=e34b4b" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pavankumar180-byte&layout=compact&hide_border=true&bg_color=0d1117&title_color=e5e7eb&text_color=9ca3af" alt="Most used languages" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=pavankumar180-byte&hide_border=true&background=0d1117&ring=8b949e&fire=8b949e&currStreakLabel=e5e7eb&sideLabels=9ca3af&dates=6b7280&currStreakNum=e5e7eb&sideNums=e5e7eb" width="70%" alt="GitHub streak" />
-</div>
-
-## Contribution activity
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pavankumar180-byte&bg_color=0d1117&color=9ca3af&line=6b7280&point=e5e7eb&area=true&hide_border=true" width="100%" alt="Contribution graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pavankumar180-byte&bg_color=0d1117&color=9ca3af&line=e34b4b&point=e5b889&area=true&hide_border=true" width="100%" alt="Contribution activity" />
 </div>
 
 ---
 
 <div align="center">
-  <sub>Thanks for stopping by · Always learning, always building.</sub>
+
+**[OPEN THE FULL CINEMATIC PORTFOLIO ↗](https://pavankumar180-byte.github.io/pavankumar180-byte/)**
+
+<sub>Always learning. Always building.</sub>
+
 </div>
