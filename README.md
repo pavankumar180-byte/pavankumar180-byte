@@ -1,111 +1,67 @@
 <!-- PAVAN KUMAR // PROFILE README -->
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/pavankumar180-byte/pavankumar180-byte/main/assets/ink-header.svg" width="100%" alt="Pavan Kumar — Build in silence" />
-  <br/>
-  <img src="https://img.shields.io/badge/COMPUTER_SCIENCE-0b0d12?style=for-the-badge&labelColor=0b0d12&color=333943" />
-  <img src="https://img.shields.io/badge/DISTRIBUTED_SYSTEMS-0b0d12?style=for-the-badge&labelColor=0b0d12&color=333943" />
-  <img src="https://img.shields.io/badge/AI_%2F_ML-0b0d12?style=for-the-badge&labelColor=0b0d12&color=333943" />
+  <img src="https://raw.githubusercontent.com/pavankumar180-byte/pavankumar180-byte/main/assets/header.svg" width="100%" alt="Pavan Kumar. Build in silence. Secure what you build."/>
+  <br/><br/>
+  <img src="https://img.shields.io/badge/CLOUD_SECURITY-0b0d12?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/DEVSECOPS-0b0d12?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/DISTRIBUTED_SYSTEMS-0b0d12?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/AI_%2F_ML-0b0d12?style=for-the-badge"/>
+  <br/><br/>
+  <img src="https://raw.githubusercontent.com/pavankumar180-byte/pavankumar180-byte/main/assets/terminal.svg" width="100%" alt="Terminal: first-year CSE at SRM University AP, class of 2029, working toward Cloud Security and DevSecOps"/>
 </div>
 
----
+<img src="https://raw.githubusercontent.com/pavankumar180-byte/pavankumar180-byte/main/assets/divider.svg" width="100%" alt=""/>
 
-## 01 / Know about me
+## 01 / Behind the ink
 
 <table>
 <tr>
-<td width="65%" valign="middle">
+<td width="62%" valign="middle">
 
-Hey, I'm **Pavan Kumar** — a Computer Science undergraduate at **SRM University**.
+Hey, I'm **Pavan**, a first-year Computer Science student at **SRM University AP**.
 
-I like understanding how things work beneath the surface: algorithms, intelligent systems, backend architecture, and distributed computing.
+Most people see the app. I'm curious about everything underneath it: the request that travels, the server that answers, the lock that's supposed to hold, and the one input that breaks it.
 
-I'm currently strengthening my foundations in **DSA, Java, C++ and Python**, while building projects that turn ideas into working systems.
+So I learn by building. A price tracker taught me to distrust user-supplied URLs. An AI search prototype taught me to distrust the documents it reads. A zombie game taught me that data structures are a lot more fun when they can bite.
 
-```python
-pavan = {
-    "focus": ["DSA", "Systems", "AI/ML"],
-    "interests": [
-        "Distributed Cloud Computing",
-        "Backend Engineering",
-        "Intelligent Systems"
-    ],
-    "currently_building": ["PriceHunt", "Riptide"],
-    "mindset": "Learn deeply. Build deliberately."
-}
-```
+The goal for 2029: **Cloud Security / DevSecOps engineer**. Every commit is a step toward it.
 
 </td>
-<td width="35%" align="center" valign="middle">
-  <img src="https://raw.githubusercontent.com/pavankumar180-byte/pavankumar180-byte/main/assets/brain-sketch.svg" width="100%" alt="Monochrome brain illustration"/>
-  <sub>Curiosity is the engine.</sub>
+<td width="38%" align="center" valign="middle">
+  <img src="https://raw.githubusercontent.com/pavankumar180-byte/pavankumar180-byte/main/assets/brain.svg" width="100%" alt="Animated brain sketch"/>
+  <br/><sub>Curiosity is the engine.</sub>
 </td>
 </tr>
 </table>
 
----
+<img src="https://raw.githubusercontent.com/pavankumar180-byte/pavankumar180-byte/main/assets/divider.svg" width="100%" alt=""/>
 
-## 02 / Top projects
+## 02 / Things I've built
 
-*Things I'm building, breaking, and improving.*
+<a href="https://github.com/pavankumar180-byte/PriceHunt"><img src="https://raw.githubusercontent.com/pavankumar180-byte/pavankumar180-byte/main/assets/card-pricehunt.svg" width="100%" alt="PriceHunt: product link comparison, variant matching and 30-day price history. Java, Spring Boot, MySQL/H2, JavaScript."/></a>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<a href="https://github.com/pavankumar180-byte/riptide-zero-trust-rag"><img src="https://raw.githubusercontent.com/pavankumar180-byte/pavankumar180-byte/main/assets/card-riptide.svg" width="100%" alt="Riptide: zero-trust RAG prototype with prompt-injection scanning and PII redaction. TypeScript, React, Vite, Supabase."/></a>
 
-### ◈ PriceHunt
+<img src="https://raw.githubusercontent.com/pavankumar180-byte/pavankumar180-byte/main/assets/card-deadcity.svg" width="100%" alt="DEAD CITY: team-built zombie survival game on data structures. HTML, CSS, JavaScript."/>
 
-A product discovery and price-comparison platform concept, designed to make comparing products across retailers easier.
+<img src="https://raw.githubusercontent.com/pavankumar180-byte/pavankumar180-byte/main/assets/divider.svg" width="100%" alt=""/>
 
-[View repository ↗](https://github.com/pavankumar180-byte/PriceHunt)
-
-</td>
-<td width="50%" valign="top" align="center">
-  <img src="https://img.shields.io/badge/PRODUCT-RESEARCH-171a20?style=for-the-badge&labelColor=090a0d&color=555d69"/>
-  <br/><br/>
-  <sub>Compare smarter. Choose better.</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ◈ Riptide — Zero Trust RAG
-
-A security-focused retrieval-augmented generation project exploring safer information retrieval and AI workflows.
-
-[View repository ↗](https://github.com/pavankumar180-byte/riptide-zero-trust-rag)
-
-</td>
-<td width="50%" valign="top" align="center">
-  <img src="https://img.shields.io/badge/AI-SECURITY-171a20?style=for-the-badge&labelColor=090a0d&color=555d69"/>
-  <br/><br/>
-  <sub>Trust the process. Verify the data.</sub>
-</td>
-</tr>
-</table>
-
----
-
-## 03 / Current toolkit
+## 03 / Arsenal
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,git,github,vscode&theme=dark" alt="Python, Java, C++, Git, GitHub and VS Code"/>
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts,html,css,spring,mysql,react,tailwind,vite,supabase,git,github,vscode&perline=9&theme=dark" alt="C, C++, Java, Python, JavaScript, TypeScript, HTML, CSS, Spring, MySQL, React, Tailwind, Vite, Supabase, Git, GitHub, VS Code"/>
 </div>
 
----
+<img src="https://raw.githubusercontent.com/pavankumar180-byte/pavankumar180-byte/main/assets/divider.svg" width="100%" alt=""/>
 
 ## 04 / The signal
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=pavankumar180-byte&show_icons=true&hide_border=true&bg_color=0d1117&title_color=f0f0f0&text_color=a6abb4&icon_color=c8cdd5" height="165" alt="GitHub statistics"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pavankumar180-byte&layout=compact&hide_border=true&bg_color=0d1117&title_color=f0f0f0&text_color=a6abb4" height="165" alt="Most used languages"/>
+  <img src="https://raw.githubusercontent.com/pavankumar180-byte/pavankumar180-byte/main/assets/snake.svg" width="100%" alt="Snake eating my contribution graph"/>
 </div>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pavankumar180-byte&bg_color=0d1117&color=a6abb4&line=e5e7eb&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution activity graph"/>
-</div>
-
----
+<img src="https://raw.githubusercontent.com/pavankumar180-byte/pavankumar180-byte/main/assets/divider.svg" width="100%" alt=""/>
 
 ## 05 / Connect
 
@@ -116,10 +72,10 @@ A security-focused retrieval-augmented generation project exploring safer inform
 
 <br/>
 
-> Code is never really finished. It just becomes a little more useful with every iteration.
+> Code is never really finished. It just gets a little harder to break.
 
 <div align="center">
   <sub>ALWAYS LEARNING · ALWAYS BUILDING · STILL IN PROGRESS</sub>
   <br/><br/>
-  <img src="https://raw.githubusercontent.com/pavankumar180-byte/pavankumar180-byte/main/assets/event-horizon.svg" width="100%" alt="Animated monochrome black hole — event horizon"/>
+  <img src="https://raw.githubusercontent.com/pavankumar180-byte/pavankumar180-byte/main/assets/event-horizon.svg" width="100%" alt="Animated monochrome black hole"/>
 </div>
